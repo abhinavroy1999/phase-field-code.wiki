@@ -2,9 +2,11 @@ Welcome to the Phase-field code wiki!
 
 I have three separate repositories on GitHub which are related to Phase-Field code: -
 
-- phase-field-code repository: This contains two different repositories (1) Cahn-Hilliard equation solver (2) Allen-Cahn equation solver (https://github.com/abhinavroy1999/phase-field-code).
-- variable-mobility-Cahn-Hilliard-code repository: This contains a directory for Variable Mobility Cahn Hilliard equation solver (https://github.com/abhinavroy1999/variable-mobility-Cahn-Hilliard-code).
-- grain-growth-phase-field-code repository: This contains Fan & Chen's grain growth model equation solver implemented in MATLAB (the C code is under development, https://github.com/abhinavroy1999/grain-growth-phase-field-code).
+- **phase-field-code** repository: This contains two different directories 
+1. Cahn-Hilliard equation solver 
+2. Allen-Cahn equation solver (https://github.com/abhinavroy1999/phase-field-code).
+- **variable-mobility-Cahn-Hilliard-code** repository: This contains a directory for Variable Mobility Cahn Hilliard equation solver (https://github.com/abhinavroy1999/variable-mobility-Cahn-Hilliard-code).
+- **grain-growth-phase-field-code** repository: This contains Fan & Chen's grain growth model equation solver implemented in MATLAB (the C code is under development, https://github.com/abhinavroy1999/grain-growth-phase-field-code).
 
 For the formulation of Cahn-Hilliard and Allen-Cahn equation, I would recommend referring to Prof. M P Gururajan's NPTEL course on Phase field modelling and checking out the videos on the derivation of Cahn-Hilliard equation, and numerical solution of Spinodal Decomposition and Order-Disorder transformation, and Grain Growth in 2D. He has explained the formulation and implemented the solver in Octave. I have borrowed the algorithms for those video lectures and implemented the same in C.
 

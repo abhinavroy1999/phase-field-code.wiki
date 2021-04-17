@@ -10,7 +10,7 @@ I have three separate repositories on GitHub which are related to Phase-Field co
 
 For the formulation of Cahn-Hilliard and Allen-Cahn equation, I would recommend referring to __Prof. M P Gururajan's NPTEL course on Phase field modelling_ and checking out the videos on the derivation of Cahn-Hilliard equation, and numerical solution of Spinodal Decomposition and Order-Disorder transformation, and Grain Growth in 2D. He has explained the formulation and implemented the solver in Octave. I have borrowed the algorithms for those video lectures and implemented the same in C.
 
-As for the Variable Mobility Cahn Hilliard equation, you can refer to the original article by [Zhu et al.](https://doi.org/10.1103/PhysRevE.60.3564). I borrowed the variational formulation and the numerical technique, namely, the semi-implicit Fourier spectral technique from their paper and implemented the formulation in C.
+As for the Variable Mobility Cahn Hilliard equation, you can refer to the original article by [Zhu et al.](https://doi.org/10.1103/PhysRevE.60.3564) I borrowed the variational formulation and the numerical technique, namely, the semi-implicit Fourier spectral technique from their paper and implemented the formulation in C.
 
 The C code has two dependencies:
 

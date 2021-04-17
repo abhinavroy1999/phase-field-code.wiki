@@ -1,4 +1,4 @@
-Welcome to the phase-field-code wiki!
+Welcome to the Phase-field code wiki!
 
 I have three separate repositories on GitHub which are related to Phase-Field code: -
 
